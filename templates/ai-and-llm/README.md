@@ -1,6 +1,6 @@
 # ✨ AI & LLMs
 
-> **36 templates** — 🧠 Multimodal AI workflows — image generation, content creation, and advanced AI model integrations with ChatGPT, Claude, Gemini, and more.
+> **37 templates** — 🧠 Multimodal AI workflows — image generation, content creation, and advanced AI model integrations with ChatGPT, Claude, Gemini, and more.
 
 [⬅️ Back to main index](../../README.md)
 
@@ -44,6 +44,7 @@
 | [Auto-generate Instagram carousels with GPT-Image-1 & AI captions from Google Sheets](7750-auto-generate-instagram-carousels-with-gpt-image-1-ai-captions-from-google-sheet/) | A tool to automatically publish Instagram carousels using a Post Description, Instructions, and the number of images you want to post — all directly from a Google Sheet. | Google Sheets, HTTP Request, Schedule Trigger, Basic LLM Chain, OpenAI Chat Model, Item List Output Parser | 81 |
 | [Automated Twitter following with hashtag targeting, Phantombuster, and GPT-4o](6760-automated-twitter-following-with-hashtag-targeting-phantombuster-and-gpt-4o/) | Growth marketers, community managers, and personal-brand builders who want to steadily grow their Twitter (X) network by following new, relevant accounts on autopilot—while respecting daily limits. | Phantombuster, Schedule Trigger, AI Agent, OpenAI Chat Model, Extract from File, Microsoft SharePoint | 75 |
 | [Seo FAQ generator for websites using GPT 5 Nano and Google Sheets](8659-seo-faq-generator-for-websites-using-gpt-5-nano-and-google-sheets/) | This workflow is designed for SEO professionals, digital agencies, content creators, and WordPress site owners who want to improve their search engine rankings automatically. | Google Sheets, HTTP Request, Gmail, Stop and Error, Schedule Trigger, OpenAI | 68 |
+| [Generate a Seedance video and wait for completion](seedance-generate-and-wait/) | Starts one metered video job and checks its task ID until completion or timeout. | Seedance, Wait, If | n/a |
 
 ---
 

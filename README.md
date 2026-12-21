@@ -77,7 +77,7 @@ Browse **13,593+** templates organized into **25 categories**. Click any categor
 | 🎯 [AI Summarization & Classification](templates/ai-tools/) | **119** | 🎯 AI-powered text summarization, sentiment analysis, classification, evaluation, and data extraction... |
 | 🤖 [AI Chatbots & Agents](templates/ai-chatbots/) | **94** | 🤖 Build intelligent chatbots, AI assistants, and autonomous agents powered by OpenAI, Anthropic, Goo... |
 | 🔍 [AI RAG & Knowledge Retrieval](templates/ai-rag/) | **49** | 📚 Retrieval-Augmented Generation (RAG) workflows, MCP integrations, vector stores, and knowledge bas... |
-| ✨ [AI & LLMs](templates/ai-and-llm/) | **36** | 🧠 Multimodal AI workflows — image generation, content creation, and advanced AI model integrations w... |
+| ✨ [AI & LLMs](templates/ai-and-llm/) | **37** | 🧠 Multimodal AI workflows — image generation, content creation, and advanced AI model integrations w... |
 | 🤗 [Customer Support](templates/support/) | **1** | 🤗 Customer support automation, help desk workflows, and service management. |
 | | **13,593** | |
 

@@ -7,7 +7,8 @@
 **What it does:**
 1. Takes any public video URL via a Set node (easy to swap for a Webhook, Airtable, or Google Sheets trigger).
 2. Calls the `/v1/video/download` HTTP endpoint to extract a hosted MP3 audio file.
-3. Passes the returned audio URL straight to `/v1/audio/subtitle` to generate ready-to-publish timestamped SRT captions.
+3. A long video answers `processing` first: the workflow waits and asks again until the file is ready.
+4. Passes the returned audio URL to `/v1/subtitles/generate` to generate ready-to-publish timestamped SRT captions.
 
 ## Setup
 
